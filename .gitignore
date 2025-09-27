@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# Local database / vector store
+db/
+data/
+
+# IDE files
+*.vscode/
+*.idea/
